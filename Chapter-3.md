@@ -1,3 +1,7 @@
+# Chapter 3: Introduction to Classes and Objects
+***
+
+
 ## Table of Contents
 ### Figures
 | Figure No.       | Description          | Filename  |
