@@ -1,9 +1,12 @@
 # Chapter 2: Introduction to Java Applications
+
 ***
 
 
 ## Table of Contents
+
 ### Figures
+
 | Figure No.       | Description          | Filename  |
 | :-------------: |:-------------:| :-----------:|
 | Fig. 2.1      | Text-printing program. | [Welcome1.java](https://github.com/chyneyee/JavaHowToProgram/blob/master/Chapter2/src/figures/Welcome1.java) |
@@ -12,9 +15,11 @@
 | Fig. 2.6 | Printing multiple lines in a dialog box. | [Welcome4.java](https://github.com/chyneyee/JavaHowToProgram/blob/master/Chapter2/src/figures/Welcome4.java) |
 | Fig. 2.7 | Addition program that displays the sum of two numbers. | [Addition.java](https://github.com/chyneyee/JavaHowToProgram/blob/master/Chapter2/src/figures/Addition.java) |
 | Fig. 2.15 | Compare integers using if statements, relational operators and equality operators. | [Comparison.java](https://github.com/chyneyee/JavaHowToProgram/blob/master/Chapter2/src/figures/Comparison.java) |
-<br>
+
+
 ### Exercises
-| Exercise No.    | Description          | Filename    |
+
+| Exercise No.    | Description          | Filename     |
 | :------------: | :-----------: | :---------: |
 | Exercise 2.10 | Write an application that displays the number 1 to 4 on the same line, with each pair of adjacent numbers separated by one space. | [Exercise0210.java](https://github.com/chyneyee/JavaHowToProgram/blob/master/Chapter2/src/exercises/Exercise0210.java) |
 | Exercise 2.11 | Write an application that asks the user to enter two integers, obtains them from the user and prints their sum, product, difference and quotient (division). | [Exercise0211.java](https://github.com/chyneyee/JavaHowToProgram/blob/master/Chapter2/src/exercises/Exercise0211.java) |
